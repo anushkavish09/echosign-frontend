@@ -2,7 +2,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { FilesetResolver, HandLandmarker } from '@mediapipe/tasks-vision'
 
-const API = 'http://127.0.0.1:5000'
+const API = 'https://echosign-zuan.onrender.com'
 
 function HandDetection({ onPrediction }) {
   const videoRef = useRef(null)
