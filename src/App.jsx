@@ -4,7 +4,7 @@ import HandDetection from './HandDetection'
 import QuickCommunication from './QuickCommunication'
 import './App.css'
 
-const API = 'http://127.0.0.1:5000'
+const API = 'https://echosign-zuan.onrender.com'
 
 // AVAILABLE WORD SIGN VIDEOS
 const AVAILABLE_SPEECH_SIGNS = [
